@@ -1,0 +1,8 @@
+monthly_amount = int(input("Введіть суму, яку відкладаєте щомісяця (грн): "))
+months = int(input("Введіть кількість місяців: "))
+
+total = 0
+
+for month in range(1, months + 1):
+    total += monthly_amount
+    print(f"Місяць {month}: {total}")
